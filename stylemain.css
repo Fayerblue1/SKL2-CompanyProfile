@@ -511,7 +511,7 @@ a{
 .line-tag-vission1{
     position: absolute;
     top: 59px;
-    left: 0px;
+    left: -40px;
     align-items: center;
     display: flex;
     gap: 11px;
@@ -590,6 +590,13 @@ a{
     border: 7px solid #ffffff;
     border-radius: 10px;
     transform: rotate(45deg);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.img-main-vission i{
+    transform: rotate(-45deg);
+    font-size: 52px;
 }
 .wrapper-taxt-main-vission{
     width: 300px;
